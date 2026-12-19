@@ -351,6 +351,8 @@ With both interfaces `I1` and `I2` having `:autoBuild` metadata, the build macro
 
 <!--subtoc-->
 
+An ordinary [build macro](macro-type-building) runs on the type declaration, not separately for each use of that type. For example, using a class `Box<T>` as both `Box<Int>` and `Box<String>` does not run its build macro once for each type argument. Use [`@:genericBuild`](macro-generic-build) when the macro needs the concrete type arguments at each use.
+
 
 
 
