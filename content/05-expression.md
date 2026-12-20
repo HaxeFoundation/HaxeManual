@@ -328,7 +328,7 @@ Accessing `object.field` if `object` is `null` would lead to a run-time error, b
 
 ##### Assignment operator
 
-Use `=` to assign a value to a writable variable or field. Unlike a compound assignment such as `+=`, it does not combine the new value with the previous one.
+Use `=` to assign a value to a writable variable or field.
 
 ```haxe
 var score = 0;
