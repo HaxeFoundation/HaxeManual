@@ -326,6 +326,16 @@ if (object != null && object.field == 1) { }
 
 Accessing `object.field` if `object` is `null` would lead to a run-time error, but the check for `object != null` guards against it.
 
+##### Assignment operator
+
+Use `=` to assign a value to a writable variable or field.
+
+```haxe
+var score = 0;
+score = 10;
+trace(score); // 10
+```
+
 ##### Compound assignment operators
 
 Operator | Operation | Operand 1 | Operand 2 | Result type 
@@ -455,7 +465,7 @@ Operators | Note | Associativity
 <code>&#124;&#124;</code> | logical or | left 
 <code>@</code> | metadata | right 
 <code>?:</code> | ternary | right 
-<code>%=</code>, <code>*=</code>, <code>/=</code>, <code>+=</code>, <code>-=</code>, <code>&lt;&lt;=</code>, <code>&gt;&gt;=</code>, <code>&gt;&gt;&gt;=</code>, <code>&amp;=</code>, <code>&#124;=</code>, <code>^=</code> | compound assignment | right 
+<code>=</code>, <code>%=</code>, <code>*=</code>, <code>/=</code>, <code>+=</code>, <code>-=</code>, <code>&lt;&lt;=</code>, <code>&gt;&gt;=</code>, <code>&gt;&gt;&gt;=</code>, <code>&amp;=</code>, <code>&#124;=</code>, <code>^=</code> | assignment and compound assignment | right 
 <code>=&gt;</code> | arrow | right 
 
 ##### Differences from C-like precedence
